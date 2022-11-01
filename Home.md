@@ -1,7 +1,5 @@
 10/31/22
-
 Research developed on the general progress of the implementation of AI in various different scenarios. Decided the final project to be an AI that can detect (Inset Object) from an image (An Image Recognition AI). Spent all of the class time researching similar AI implementations looking for how they've implemented AI in their programs, and what kind of AI they've implemented (Ex: for games like Tic-Tac-Toe it is common to implement a Min/Max algorithm as the AI). (Hopefully the user will be able to upload an image, and it will search the image for(Insert Object) with a high accuracy).
 
 11/1/22
-
 Learning machine learning through TensorFlow/Google Colabs on the basics of Image Recognition & how to perform so using machine learning (With Tensorflow  & Keras).
