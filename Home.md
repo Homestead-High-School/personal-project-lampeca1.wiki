@@ -3,5 +3,4 @@ Research developed on the general progress of the implementation of AI in variou
 
 
 11/1/22
-
 Learning machine learning through TensorFlow/Google Colabs on the basics of Image Recognition & how to perform so using machine learning (With Tensorflow  & Keras).
