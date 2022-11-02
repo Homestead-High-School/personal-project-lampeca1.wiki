@@ -4,3 +4,7 @@ Research developed on the general progress of the implementation of AI in variou
 
 11/1/22
 Learning machine learning through TensorFlow/Google Colabs on the basics of Image Recognition & how to perform so using machine learning (With Tensorflow  & Keras).
+
+
+11/2/22
+Explored Machine Learning activities and classes through Google Machine Learning website/program. Learned / interacted with machine learning developments and activities to gain a better understanding / grasp on how different types of machine learning work.
