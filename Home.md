@@ -7,4 +7,4 @@ Learning machine learning through TensorFlow/Google Colabs on the basics of Imag
 
 
 11/2/22
-Explored Machine Learning activities and classes through Google Machine Learning website/program. Learned / interacted with machine learning developments and activities to gain a better understanding / grasp on how different types of machine learning work.
+Explored Machine Learning activities and classes through Google Machine Learning website/program. Learned / interacted with machine learning developments and activities to gain a better understanding on how different types of machine learning work. Thinking of changing the objective of the final project towards a comparison between 2 objects when given an image (AKA. You give the AI an image of either object 1 or object 2 (with variations), and the AI will tell you if the image is either of class 1 (Object 1) or class 2 (Object 2) So an example of this is the AI will tell you if the image you sent in is a bear, or a bee).
