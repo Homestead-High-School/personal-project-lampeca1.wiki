@@ -12,3 +12,7 @@ Explored Machine Learning activities and classes through Google Machine Learning
 
 11/3/22
 Furthered my exploration using teachablemachine.withgoogle.com/train/image to develop a better idea on how I should sort and develop my program. I also got to mess around with how the program should work, seeing the results, the inaccuracies, and how the AI works. the website also allows you to export the ai/code (not the models used), and it gives an easier insight on how to develop / create the ai.
+
+
+11/4/22
+After having a more develop knowledge on machine learning and how it's used/implemented in various things, have chosen to change the directory of the final person project from image recognition towards using an AI to take various (images) taken from webcam & to use the images as a symbol to do a certain input. This input will be an input of a game. So essentially, you create a database of images from your webcam to train the ai of a certain input, and you will repeat those inputs to play a game. (I plan on the game being snake, meaning there will be 4 inputs, Left, Right, Up, and Down).
