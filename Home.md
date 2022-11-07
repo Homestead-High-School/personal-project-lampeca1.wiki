@@ -16,3 +16,19 @@ Furthered my exploration using teachablemachine.withgoogle.com/train/image to de
 
 11/4/22
 After having a more develop knowledge on machine learning and how it's used/implemented in various things, have chosen to change the directory of the final person project from image recognition towards using an AI to take various (images) taken from webcam & to use the images as a symbol to do a certain input. This input will be an input of a game. So essentially, you create a database of images from your webcam to train the ai of a certain input, and you will repeat those inputs to play a game. (I plan on the game being snake, meaning there will be 4 inputs, Left, Right, Up, and Down - Inspiration from the teachablemachine ai implementation using webcam images to sort into a class / action). Spent the day looking at various information and examples and starting the basis of coding the final project.
+
+
+1 Week Reflection
+-Biggest Roadblock?
+        +Learning the basics of machine learning and coding in a different language.
+-On a scale of 1-5 how close are you from completing your goal? Why?
+        +3. I feel this because I know as I code, and incorporate machine learning (AI) into my code, it is inevitable that I'll come across some 
+            issues that may conflict with the project.
+-How can someone help you right now?
+        +Talking/Working out the incorporation of machine learning (AI) into my project would help me greatly.
+-If this project was you working for a business/company & the end of the trimester was the deadline, what have you learned about the process?
+        +I've learned that it is best to come up with a clear and concise output, as I have already changed the main goal of the project 2 times and 
+         wasted time.
+
+
+11/7/22
