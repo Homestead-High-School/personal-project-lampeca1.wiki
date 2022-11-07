@@ -19,14 +19,22 @@ After having a more develop knowledge on machine learning and how it's used/impl
 
 
 1 Week Reflection
+
 -Biggest Roadblock?
+
         +Learning the basics of machine learning and coding in a different language.
+
 -On a scale of 1-5 how close are you from completing your goal? Why?
+
         +3. I feel this because I know as I code, and incorporate machine learning (AI) into my code, it is inevitable that I'll come across some 
             issues that may conflict with the project.
+
 -How can someone help you right now?
+
         +Talking/Working out the incorporation of machine learning (AI) into my project would help me greatly.
+
 -If this project was you working for a business/company & the end of the trimester was the deadline, what have you learned about the process?
+
         +I've learned that it is best to come up with a clear and concise output, as I have already changed the main goal of the project 2 times and 
          wasted time.
 
