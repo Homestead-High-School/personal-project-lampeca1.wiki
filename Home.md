@@ -41,3 +41,7 @@ After having a more develop knowledge on machine learning and how it's used/impl
 
 11/7/22
 I've started creating my AI that'll be taking the inputs from the webcam into functions & furthered the basis of coding the game of snake through Javascript (To match AI's code).
+
+
+11/8/22
+Finished coding / implementing AI for the project and started doing work on the actual game of Snake.
