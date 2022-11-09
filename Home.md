@@ -44,4 +44,8 @@ I've started creating my AI that'll be taking the inputs from the webcam into fu
 
 
 11/8/22
-Finished coding / implementing AI for the project and started doing work on the actual game of Snake in JavaScript (Because the framework for the AI (Using MachineLearning) exports into JavaScript).
+I finished coding / implementing AI for the project and started doing work on the actual game of Snake in JavaScript (Because the framework for the AI (Using MachineLearning) exports into JavaScript).
+
+
+11/9/22
+Continued working on the actual game of Snake you will play. (I worked a lot outside of class).
