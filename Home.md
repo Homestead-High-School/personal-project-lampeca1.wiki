@@ -49,3 +49,7 @@ I finished coding / implementing AI for the project and started doing work on th
 
 11/9/22
 Continued working on the actual game of Snake you will play. (I worked a lot outside of class).
+
+
+11/10/22
+Finished the code on the actual game of Snake you will play (through the AI (through the direction you turn your head)).
