@@ -53,3 +53,7 @@ Continued working on the actual game of Snake you will play. (I worked a lot out
 
 11/10/22
 Finished the code on the actual game of Snake you will play (through the AI (through the direction you turn your head)).
+
+
+11/11/22
+Started working on a HTML file for the game.
