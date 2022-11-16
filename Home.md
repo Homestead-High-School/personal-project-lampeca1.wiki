@@ -57,3 +57,15 @@ Finished the code on the actual game of Snake you will play (through the AI (thr
 
 11/11/22
 Started working on a HTML file for the game.
+
+
+11/14/22
+Absent - couldn't work on anything
+
+
+11/15/22
+Continued working on HTML file and spent time on some CSS files and finding an extension that can run the HTML file since Code Runner doesn't recognize it when you run it exclusively
+
+
+11/16/22
+Worked more on the HTML file to get the game functioning & to actually have the game visible.
