@@ -69,3 +69,7 @@ Continued working on HTML file and spent time on some CSS files and finding an e
 
 11/16/22
 Worked more on the HTML file to get the game functioning & to actually have the game visible.
+
+
+11/17/22
+Got the HTML File to display all but the game. Spent the rest of the time trying to debug / figure out why it's not showing up / possibly starting.
