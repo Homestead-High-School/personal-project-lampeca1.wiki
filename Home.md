@@ -73,3 +73,10 @@ Worked more on the HTML file to get the game functioning & to actually have the 
 
 11/17/22
 Got the HTML File to display all but the game. Spent the rest of the time trying to debug / figure out why it's not showing up / possibly starting.
+
+
+11/18/22
+No access to the computer lab, no work done.
+
+
+11/21/22 Fixed Snake code & HTML. Game officially works/is finished.
